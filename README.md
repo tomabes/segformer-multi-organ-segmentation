@@ -32,11 +32,6 @@ assets/
 requirements.txt
 ```
 
-## Run the project
-
-Google Colab with a GPU runtime is recommended. 
-The original dataset and trained weights are not committed to this repository.
-
 ## Tools
 
 Python, PyTorch, SegFormer, MiT-B2, `segmentation-models-pytorch`, Albumentations, OpenCV, NumPy, pandas and Matplotlib.
