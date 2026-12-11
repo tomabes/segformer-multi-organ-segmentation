@@ -1,4 +1,4 @@
-# Biomedical Image Segmentation with PyTorch
+# Segformer Multi-organ Segmentation
 
 Deep learning pipeline for binary segmentation of biomedical images from several organs and imaging modalities. The model uses **SegFormer with an ImageNet-pretrained MiT-B2 encoder** and was developed for the OpenBio image-segmentation competition.
 
